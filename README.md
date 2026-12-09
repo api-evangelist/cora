@@ -72,7 +72,7 @@ Cora is a Brazilian digital bank (conta PJ) for small and medium businesses, off
 
 Everything profiled for Cora is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cora/](https://apis.io/providers/cora/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (14)
 
 - [Cora API](https://apis.io/apis/cora/cora-api/) — Cora's transactional banking API for Direct Integration: registered boleto and carnê (installment) issuance, Pix QR codes, account data, balance and…
 - [Cora Balance API](https://apis.io/apis/cora/cora-balance-api/) — The Balance API from Cora — 1 operation(s) for balance.
@@ -83,7 +83,6 @@ Everything profiled for Cora is published on APIs.io rather than in this reposit
 - [Cora Dados De Conta API](https://apis.io/apis/cora/cora-dados-de-conta-api/) — The Dados De Conta API from Cora — 1 operation(s) for dados de conta.
 - [Cora Initiate API](https://apis.io/apis/cora/cora-initiate-api/) — The Initiate API from Cora — 1 operation(s) for initiate.
 - [Cora Issuer API](https://apis.io/apis/cora/cora-issuer-api/) — The Issuer API from Cora — 1 operation(s) for issuer.
-- [Cora Notificações API](https://apis.io/apis/cora/cora-notifica-es-api/) — The Notificações API from Cora — 1 operation(s) for notificações.
 - [Cora Notifications API](https://apis.io/apis/cora/cora-notifications-api/) — The Notifications API from Cora — 1 operation(s) for notifications.
 - [Cora Pagamento De Impostos API](https://apis.io/apis/cora/cora-pagamento-de-impostos-api/) — The Pagamento De Impostos API from Cora — 1 operation(s) for pagamento de impostos.
 - [Cora Pay API](https://apis.io/apis/cora/cora-pay-api/) — The Pay API from Cora — 1 operation(s) for pay.
@@ -131,6 +130,19 @@ The permissions the API asks for.
 
 - [Cora Scopes](https://apis.io/scopes/cora/cora-scopes/)
 
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Cora Plans Pricing](https://apis.io/plans/cora/cora-plans-pricing/)
+- [Cora Price Estimates](https://apis.io/plans/cora/cora-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cora Finops](https://apis.io/finops/cora/cora-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -147,18 +159,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.4 |
-| Contract quality | 56.2 |
+| Contract quality | 63.6 |
 | Contract governance | 31.8 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 42.9 |
-| Access clarity | 21.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 61.9 |
+| Access clarity | 57.4 |
 
-**Agent readiness 37.3** — agent-ready
+**Agent readiness 36.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,7 +183,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -183,8 +195,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.6** — Banking & Open Finance
+**Regulatory alignment 29.9** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cora/](https://apis.io/providers/cora/).
 
